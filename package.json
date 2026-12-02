@@ -1,8 +1,8 @@
 {
-  "name": "@xayz/baileys",
+  "name": "@aciroo/baileys",
   "type": "module",
   "version": "1.0.0",
-  "description": "A WebSockets library for interacting with WhatsApp Web — XYCoolcraft fork of Baileys",
+  "description": "A WebSockets library for interacting with WhatsApp Web — ACIROO",
   "keywords": [
     "xycoolcraft",
     "xayz",
